@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+.touch-appropriate {
+	position: relative;
+}
+.touch-appropriate::before {
+	content: '';
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	top: 50%;
+	left: 50%;
+	translate: -50% -50%;
+}
