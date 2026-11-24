@@ -1,5 +1,4 @@
 <script lang="ts">
-	import { cn } from 'cn';
 	import type { HTMLButtonAttributes } from 'svelte/elements';
 	import { tv, type VariantProps } from 'tailwind-variants';
 
@@ -8,7 +7,7 @@
 	}
 
 	const buttonVariants = tv({
-		base: 'transition-all bg-gray-100 rounded-full text-sm border-blue-300 border px-3 py-1 font-semibold focus:ring-blue-600 focus:ring-2 hover:bg-gray-200 hover:border-blue-400 active:scale-80 touch-appropriate'
+		base: 'cursor-pointer transition-all text-indigo-700 rounded-full text-sm border-indigo-300 border px-3 py-1 font-semibold hover:bg-indigo-500 hover:text-white focus:ring-indigo-600 focus:ring-2 hover:border-indigo-400 active:scale-98 disabled:opacity-20 disabled:pointer-events-none touch-appropriate'
 	});
 
 	let { children, class: className, ...rest }: ButtonProps = $props();

@@ -2,9 +2,22 @@
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
 
+h2 {
+	@apply font-bold;
+}
+
+label {
+	@apply text-sm;
+}
+
+legend {
+	@apply pb-1;
+}
+
 .touch-appropriate {
 	position: relative;
 }
+
 .touch-appropriate::before {
 	content: '';
 	position: absolute;
